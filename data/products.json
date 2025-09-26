@@ -1,0 +1,124 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 59.99,
+    "description_short": "Comfortable on-ear wireless headphones with long battery life.",
+    "description_long": "These wireless headphones feature 30 hours of battery life, Bluetooth 5.0, and cushioned ear pads for all-day comfort. Perfect for music lovers and remote workers.",
+    "reviews": [
+      {
+        "user": "Alice",
+        "rating": 5,
+        "comment": "Great sound quality and very comfy!"
+      },
+      {
+        "user": "Bob",
+        "rating": 4,
+        "comment": "Battery lasts long, but bass could be stronger."
+      }
+    ],
+    "image": "/images/headphones.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 89.99,
+    "description_short": "Durable mechanical keyboard with customizable RGB lighting.",
+    "description_long": "A high-quality mechanical keyboard with blue switches, full key rollover, and per-key RGB lighting. Designed for gamers and programmers who value tactile feedback.",
+    "reviews": [
+      {
+        "user": "Charlie",
+        "rating": 5,
+        "comment": "Typing feels amazing, RGB looks great."
+      },
+      {
+        "user": "Dana",
+        "rating": 3,
+        "comment": "Loud switches, not great for office use."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "category": "Sportswear",
+    "price": 120.0,
+    "description_short": "Lightweight and durable shoes for long-distance running.",
+    "description_long": "Engineered with breathable mesh and cushioned soles, these shoes provide excellent support for both casual joggers and professional athletes.",
+    "reviews": [
+      {
+        "user": "Eve",
+        "rating": 5,
+        "comment": "Super comfortable, perfect for marathons!"
+      },
+      {
+        "user": "Frank",
+        "rating": 4,
+        "comment": "Great quality but slightly pricey."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 4,
+    "name": "Water Bottle",
+    "category": "Sportswear",
+    "price": 15.5,
+    "description_short": "Reusable BPA-free water bottle with leak-proof design.",
+    "description_long": "Stay hydrated with this eco-friendly bottle made of durable Tritan plastic. Features a 750ml capacity, flip-top lid, and easy-to-carry strap.",
+    "reviews": [
+      { "user": "Grace", "rating": 5, "comment": "No leaks, easy to clean!" },
+      {
+        "user": "Hank",
+        "rating": 4,
+        "comment": "Good quality but scratches easily."
+      }
+    ],
+    "image": "/images/water-bottle.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Desk Lamp",
+    "category": "Home",
+    "price": 35.0,
+    "description_short": "Adjustable LED desk lamp with three brightness levels.",
+    "description_long": "Perfect for studying or working late, this lamp features touch controls, a USB charging port, and a sleek modern design.",
+    "reviews": [
+      {
+        "user": "Ivy",
+        "rating": 5,
+        "comment": "Love the adjustable brightness!"
+      },
+      {
+        "user": "Jack",
+        "rating": 4,
+        "comment": "Nice design, but base could be sturdier."
+      }
+    ],
+    "image": "/images/lamp.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Cookware Set",
+    "category": "Home",
+    "price": 150.0,
+    "description_short": "10-piece non-stick cookware set for all your cooking needs.",
+    "description_long": "Includes frying pans, saucepans, and pots with glass lids. Dishwasher safe and designed for even heat distribution on all stovetops.",
+    "reviews": [
+      {
+        "user": "Kim",
+        "rating": 5,
+        "comment": "Great value, everything cooks evenly."
+      },
+      {
+        "user": "Leo",
+        "rating": 4,
+        "comment": "Handles get hot sometimes, but otherwise great."
+      }
+    ],
+    "image": "/images/cookware.jpg"
+  }
+]
