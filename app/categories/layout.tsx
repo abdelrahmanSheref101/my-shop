@@ -1,4 +1,7 @@
 import Link from "next/link";
+import CtgrsSideBar from "./CtgrsSideBar";
+
+const categories = ["All", "Electronics", "Clothing", "Home", "Accessories"];
 
 export default function CategoryLayout({
         children,
@@ -6,8 +9,10 @@ export default function CategoryLayout({
         children: React.ReactNode;
 }) {
         return (
-                <div>
-                        <aside>some categories here lol</aside>
+                <div className="mt-4 flex flex-col space-y-8 ">
+                        <aside>
+                                <CtgrsSideBar categories={categories} />
+                        </aside>
                         <main>{children}</main>
                 </div>
         );

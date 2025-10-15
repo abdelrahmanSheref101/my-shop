@@ -26,10 +26,12 @@ export default function RootLayout({
         return (
                 <html lang="en">
                         <body
-                                className={`${geistSans.variable} ${geistMono.variable} antialiased `}
+                                className={`${geistSans.variable} ${geistMono.variable} antialiased`}
                         >
-                                <Header />
-                                {children}
+                                <Header className="" />
+                                <div className="base-grid-layout">
+                                        <main className="base-child-layout">{children}</main>
+                                </div>
                         </body>
                 </html>
         );

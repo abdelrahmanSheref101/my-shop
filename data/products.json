@@ -18,7 +18,7 @@
         "comment": "Battery lasts long, but bass could be stronger."
       }
     ],
-    "image": "/images/headphones.jpeg"
+    "image": ""
   },
   {
     "id": 2,
@@ -77,7 +77,7 @@
         "comment": "Good quality but scratches easily."
       }
     ],
-    "image": "/images/water-bottle.jpg"
+    "image": ""
   },
   {
     "id": 5,
@@ -98,7 +98,7 @@
         "comment": "Nice design, but base could be sturdier."
       }
     ],
-    "image": "/images/lamp.jpg"
+    "image": ""
   },
   {
     "id": 6,
@@ -119,6 +119,584 @@
         "comment": "Handles get hot sometimes, but otherwise great."
       }
     ],
-    "image": "/images/cookware.jpg"
+    "image": ""
+  },
+  {
+    "id": 7,
+    "name": "Smartwatch Pro",
+    "category": "Electronics",
+    "price": 199.99,
+    "description_short": "Feature-rich smartwatch with fitness tracking and notifications.",
+    "description_long": "This smartwatch offers heart-rate monitoring, sleep tracking, GPS, and smartphone notifications. Water-resistant and with a full-touch display.",
+    "reviews": [
+      {
+        "user": "Maya",
+        "rating": 4,
+        "comment": "Handy features, battery could be better."
+      },
+      {
+        "user": "Nate",
+        "rating": 5,
+        "comment": "Excellent fitness tracking and accurate GPS."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 8,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 45.0,
+    "description_short": "Portable Bluetooth speaker with clear sound and bass boost.",
+    "description_long": "Compact speaker with up to 12 hours playtime, waterproof design, and a built-in microphone for hands-free calls.",
+    "reviews": [
+      {
+        "user": "Olga",
+        "rating": 5,
+        "comment": "Surprisingly loud for its size."
+      },
+      {
+        "user": "Paul",
+        "rating": 4,
+        "comment": "Sound is great but battery charge time is long."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 9,
+    "name": "Yoga Mat",
+    "category": "Sportswear",
+    "price": 25.0,
+    "description_short": "Non-slip yoga mat with cushioning for joints.",
+    "description_long": "This thick, non-toxic yoga mat provides grip and support for all types of workouts. Lightweight and easy to roll up for transport.",
+    "reviews": [
+      { "user": "Quinn", "rating": 5, "comment": "Comfortable and grippy." },
+      {
+        "user": "Rita",
+        "rating": 4,
+        "comment": "Nice thickness but a bit heavy."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 10,
+    "name": "E-reader",
+    "category": "Electronics",
+    "price": 129.99,
+    "description_short": "Compact e-reader with adjustable front light.",
+    "description_long": "Store thousands of books and read comfortably with adjustable brightness and a glare-free display. Long battery life for weeks of reading.",
+    "reviews": [
+      {
+        "user": "Sam",
+        "rating": 5,
+        "comment": "Fantastic for reading on the go."
+      },
+      {
+        "user": "Tara",
+        "rating": 4,
+        "comment": "Screen could be a bit sharper."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 11,
+    "name": "Fitness Tracker Band",
+    "category": "Electronics",
+    "price": 39.99,
+    "description_short": "Slim fitness band for daily activity tracking.",
+    "description_long": "Tracks steps, calories, sleep, and heart rate. Lightweight design with interchangeable bands and mobile app integration.",
+    "reviews": [
+      {
+        "user": "Uma",
+        "rating": 4,
+        "comment": "Lightweight and accurate for steps."
+      },
+      {
+        "user": "Vik",
+        "rating": 3,
+        "comment": "App pairing was a little tricky."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 12,
+    "name": "Trail Backpack",
+    "category": "Outdoors",
+    "price": 75.0,
+    "description_short": "Durable hiking backpack with hydration sleeve.",
+    "description_long": "Built for day hikes and short trips, this backpack includes multiple compartments, reinforced straps, and a hydration reservoir pocket.",
+    "reviews": [
+      { "user": "Will", "rating": 5, "comment": "Comfortable on long hikes." },
+      {
+        "user": "Xena",
+        "rating": 4,
+        "comment": "Good build, zippers could be smoother."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 13,
+    "name": "Camping Stove",
+    "category": "Outdoors",
+    "price": 49.5,
+    "description_short": "Lightweight portable camping stove for cooking outdoors.",
+    "description_long": "Easy to set up, efficient burner with adjustable flame control. Ideal for camping, backpacking, and picnics.",
+    "reviews": [
+      { "user": "Yara", "rating": 4, "comment": "Heats quickly, stable base." },
+      { "user": "Zed", "rating": 3, "comment": "Fuel canisters a bit pricey." }
+    ],
+    "image": ""
+  },
+  {
+    "id": 14,
+    "name": "Ceramic Mug Set",
+    "category": "Home",
+    "price": 22.0,
+    "description_short": "Set of four ceramic mugs with modern design.",
+    "description_long": "Dishwasher and microwave safe, these mugs have a comfortable handle and a matte finish for a minimalist kitchen aesthetic.",
+    "reviews": [
+      {
+        "user": "Anna",
+        "rating": 5,
+        "comment": "Perfect size and looks great."
+      },
+      {
+        "user": "Ben",
+        "rating": 4,
+        "comment": "One chip after a month but otherwise good."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 15,
+    "name": "Noise-Canceling Earbuds",
+    "category": "Electronics",
+    "price": 79.99,
+    "description_short": "In-ear earbuds with active noise cancellation.",
+    "description_long": "Compact earbuds with ANC, clear calls, and a pocket-sized charging case. Great for commuting and focused work.",
+    "reviews": [
+      {
+        "user": "Cara",
+        "rating": 5,
+        "comment": "Excellent noise reduction for the price."
+      },
+      { "user": "Drew", "rating": 4, "comment": "Fit is tight for my ears." }
+    ],
+    "image": ""
+  },
+  {
+    "id": 16,
+    "name": "Standing Desk Mat",
+    "category": "Office",
+    "price": 49.99,
+    "description_short": "Ergonomic anti-fatigue mat for standing desks.",
+    "description_long": "Reduces strain while standing, with a cushioned surface and non-slip base. Easy to clean and built to last.",
+    "reviews": [
+      {
+        "user": "Ellen",
+        "rating": 5,
+        "comment": "Made standing all day much easier."
+      },
+      {
+        "user": "Finn",
+        "rating": 4,
+        "comment": "Padding is excellent but big."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 17,
+    "name": "Automatic Pet Feeder",
+    "category": "Home",
+    "price": 89.0,
+    "description_short": "Programmable pet feeder for dry food.",
+    "description_long": "Schedule meals, control portions, and monitor feeding times. Suitable for cats and small dogs with easy-to-clean components.",
+    "reviews": [
+      {
+        "user": "Gina",
+        "rating": 5,
+        "comment": "Very reliable and convenient."
+      },
+      {
+        "user": "Hugo",
+        "rating": 3,
+        "comment": "Occasionally jams with larger kibble."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 18,
+    "name": "Air Purifier",
+    "category": "Home",
+    "price": 129.99,
+    "description_short": "HEPA air purifier for small to medium rooms.",
+    "description_long": "Removes dust, pollen, and odors with multi-stage filtration. Quiet mode for nighttime use and an air quality indicator.",
+    "reviews": [
+      {
+        "user": "Ira",
+        "rating": 5,
+        "comment": "Noticeable difference in air quality."
+      },
+      {
+        "user": "Jules",
+        "rating": 4,
+        "comment": "Filter replacements add to cost."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 19,
+    "name": "Photo Printer",
+    "category": "Electronics",
+    "price": 99.0,
+    "description_short": "Compact photo printer for smartphone photos.",
+    "description_long": "Print borderless photos directly from your phone via wireless connection. Uses high-quality dye-sublimation printing for durable prints.",
+    "reviews": [
+      {
+        "user": "Kara",
+        "rating": 5,
+        "comment": "Prints look great and vibrant."
+      },
+      {
+        "user": "Liam",
+        "rating": 4,
+        "comment": "Cartridges are a bit expensive."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 20,
+    "name": "Electric Kettle",
+    "category": "Kitchen",
+    "price": 34.99,
+    "description_short": "Fast-boil electric kettle with auto shut-off.",
+    "description_long": "Boils water quickly with a large capacity and a concealed heating element. Safety features include boil-dry protection.",
+    "reviews": [
+      { "user": "Mona", "rating": 5, "comment": "Boils fast and looks sleek." },
+      {
+        "user": "Noah",
+        "rating": 4,
+        "comment": "Lid hinge feels slightly loose."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 21,
+    "name": "Comfort Pillow",
+    "category": "Home",
+    "price": 45.0,
+    "description_short": "Ergonomic memory foam pillow for better sleep.",
+    "description_long": "Provides neck support and pressure relief with breathable cover. Machine-washable cover and hypoallergenic fill.",
+    "reviews": [
+      { "user": "Opal", "rating": 5, "comment": "Best pillow I've owned." },
+      {
+        "user": "Perry",
+        "rating": 4,
+        "comment": "Took a few nights to get used to."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 22,
+    "name": "Electric Screwdriver Set",
+    "category": "Tools",
+    "price": 29.99,
+    "description_short": "Rechargeable electric screwdriver with multiple bits.",
+    "description_long": "Convenient for small repairs and assembly tasks. Compact design with a powerful motor and LED work light.",
+    "reviews": [
+      { "user": "Quincy", "rating": 5, "comment": "Handy and saves time." },
+      {
+        "user": "Rae",
+        "rating": 4,
+        "comment": "Battery life is decent for occasional use."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 23,
+    "name": "Children's Puzzle",
+    "category": "Toys",
+    "price": 14.99,
+    "description_short": "Colorful 200-piece puzzle for kids.",
+    "description_long": "Large pieces for small hands, educational and promotes problem-solving skills. Made from durable cardboard with bright artwork.",
+    "reviews": [
+      {
+        "user": "Sage",
+        "rating": 5,
+        "comment": "Keeps kids entertained for hours."
+      },
+      {
+        "user": "Ted",
+        "rating": 4,
+        "comment": "A few pieces were snug but fine."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 24,
+    "name": "Hair Dryer Pro",
+    "category": "Beauty",
+    "price": 59.0,
+    "description_short": "Professional hair dryer with ionic technology.",
+    "description_long": "Dries hair quickly while reducing frizz and adding shine. Multiple heat and speed settings plus a cool shot button.",
+    "reviews": [
+      { "user": "Una", "rating": 5, "comment": "Dries hair fast and smooth." },
+      { "user": "Vera", "rating": 4, "comment": "A bit noisy but powerful." }
+    ],
+    "image": ""
+  },
+  {
+    "id": 25,
+    "name": "Gardening Tool Kit",
+    "category": "Outdoors",
+    "price": 39.99,
+    "description_short": "Essential gardening tools with ergonomic handles.",
+    "description_long": "Includes trowel, cultivator, pruning shears, and a durable carry tote. Rust-resistant metal and comfortable grips.",
+    "reviews": [
+      {
+        "user": "Wes",
+        "rating": 5,
+        "comment": "Perfect starter kit for my garden."
+      },
+      {
+        "user": "Ximena",
+        "rating": 4,
+        "comment": "Shears are sharp and useful."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 26,
+    "name": "Car Vacuum",
+    "category": "Automotive",
+    "price": 49.99,
+    "description_short": "Compact handheld vacuum for car interiors.",
+    "description_long": "Powerful suction with multiple nozzles for tight spaces. Cordless design with rechargeable battery and washable filter.",
+    "reviews": [
+      {
+        "user": "Yusuf",
+        "rating": 5,
+        "comment": "Great suction and very portable."
+      },
+      {
+        "user": "Zara",
+        "rating": 4,
+        "comment": "Battery lasts through a good clean."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 27,
+    "name": "Laptop Stand",
+    "category": "Office",
+    "price": 29.0,
+    "description_short": "Adjustable laptop stand for ergonomic setup.",
+    "description_long": "Raises screen height to improve posture, foldable for travel, and made from lightweight aluminum with anti-slip pads.",
+    "reviews": [
+      {
+        "user": "Abe",
+        "rating": 5,
+        "comment": "Solid build and easy to adjust."
+      },
+      {
+        "user": "Bea",
+        "rating": 4,
+        "comment": "Could use more height options."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 28,
+    "name": "Stainless Steel Knife Set",
+    "category": "Kitchen",
+    "price": 79.99,
+    "description_short": "8-piece stainless steel kitchen knife set with block.",
+    "description_long": "High-carbon stainless steel blades stay sharp longer. Ergonomic handles and safe storage block included.",
+    "reviews": [
+      {
+        "user": "Cody",
+        "rating": 5,
+        "comment": "Knives are very sharp and balanced."
+      },
+      { "user": "Dana", "rating": 4, "comment": "Block could be more compact." }
+    ],
+    "image": ""
+  },
+  {
+    "id": 29,
+    "name": "Slow Cooker",
+    "category": "Kitchen",
+    "price": 59.5,
+    "description_short": "6-quart slow cooker with multiple settings.",
+    "description_long": "Perfect for stews, soups, and slow-cooked meals. Removable ceramic pot is dishwasher safe for easy cleanup.",
+    "reviews": [
+      {
+        "user": "Ethan",
+        "rating": 5,
+        "comment": "Makes dinner prep effortless."
+      },
+      {
+        "user": "Fiona",
+        "rating": 4,
+        "comment": "Takes a bit longer than expected but cooks well."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 30,
+    "name": "Portable Monitor",
+    "category": "Electronics",
+    "price": 159.99,
+    "description_short": "14-inch portable monitor for dual-screen setups.",
+    "description_long": "Lightweight and slim USB-C powered monitor ideal for productivity on the go. Supports 1080p resolution and adjustable stand.",
+    "reviews": [
+      {
+        "user": "Gabe",
+        "rating": 5,
+        "comment": "Great for travel and extra screen space."
+      },
+      {
+        "user": "Heidi",
+        "rating": 4,
+        "comment": "Colors are good but not perfect."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 31,
+    "name": "Board Game Classic",
+    "category": "Toys",
+    "price": 29.99,
+    "description_short": "Strategy board game for family game nights.",
+    "description_long": "Engaging mechanics, easy-to-learn rules, and replayability for all ages. Includes high-quality game pieces and a rulebook.",
+    "reviews": [
+      {
+        "user": "Ian",
+        "rating": 5,
+        "comment": "Fun and competitive—great for parties."
+      },
+      { "user": "Jada", "rating": 4, "comment": "Box could be more durable." }
+    ],
+    "image": ""
+  },
+  {
+    "id": 32,
+    "name": "Scented Candle Duo",
+    "category": "Home",
+    "price": 24.5,
+    "description_short": "Pair of scented candles with long burn time.",
+    "description_long": "Made with natural wax blends and lead-free cotton wicks. Subtle fragrances suitable for living rooms and bedrooms.",
+    "reviews": [
+      {
+        "user": "Kendall",
+        "rating": 5,
+        "comment": "Lovely scent and long-lasting."
+      },
+      {
+        "user": "Lola",
+        "rating": 4,
+        "comment": "One candle had a small dent but burned fine."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 33,
+    "name": "Wireless Charger Pad",
+    "category": "Electronics",
+    "price": 19.99,
+    "description_short": "Qi-certified wireless charging pad for smartphones.",
+    "description_long": "Slim and compact charger with anti-slip surface. Fast charging compatible with most Qi-enabled devices.",
+    "reviews": [
+      {
+        "user": "Miles",
+        "rating": 5,
+        "comment": "Charges my phone quickly and reliably."
+      },
+      {
+        "user": "Nora",
+        "rating": 4,
+        "comment": "Sometimes needs slight repositioning."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 34,
+    "name": " insulated Lunch Box",
+    "category": "Kitchen",
+    "price": 21.0,
+    "description_short": "Lunch box with insulated compartment and utensils.",
+    "description_long": "Keeps food warm or cool for hours, includes a removable divider and reusable cutlery. Leak-resistant design.",
+    "reviews": [
+      { "user": "Omar", "rating": 5, "comment": "Perfect for work lunches." },
+      {
+        "user": "Pia",
+        "rating": 4,
+        "comment": "A bit bulky but very functional."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 35,
+    "name": "Programmable Coffee Maker",
+    "category": "Kitchen",
+    "price": 89.99,
+    "description_short": "12-cup programmable coffee maker with auto-start.",
+    "description_long": "Brew strength control, timer, and reusable filter make this coffee maker convenient for daily use. Keep-warm plate keeps coffee hot.",
+    "reviews": [
+      {
+        "user": "Quentin",
+        "rating": 5,
+        "comment": "Great aroma and consistent brew."
+      },
+      {
+        "user": "Rosa",
+        "rating": 4,
+        "comment": "Warm plate is useful but could be hotter."
+      }
+    ],
+    "image": ""
+  },
+  {
+    "id": 36,
+    "name": "Desk Organizer Set",
+    "category": "Office",
+    "price": 27.5,
+    "description_short": "Multi-piece desk organizer for tidy workspaces.",
+    "description_long": "Includes pen holder, letter tray, sticky note holder, and a small drawer. Modern design to keep your desk clutter-free.",
+    "reviews": [
+      {
+        "user": "Steve",
+        "rating": 5,
+        "comment": "Keeps my desk neat and looks good."
+      },
+      {
+        "user": "Trina",
+        "rating": 4,
+        "comment": "Plastic feels light but does the job."
+      }
+    ],
+    "image": ""
   }
 ]

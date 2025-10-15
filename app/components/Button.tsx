@@ -28,13 +28,15 @@ export function NavButton({
         content,
         styleType = "primary",
         href,
+        className,
 }: {
         content: string;
         styleType?: string;
         href: string;
+        className?: string;
 }) {
         return (
-                <Link href={href} className={styles[styleType]}>
+                <Link href={href} className={`${styles[styleType]} ${className}`}>
                         {content}
                 </Link>
         );
